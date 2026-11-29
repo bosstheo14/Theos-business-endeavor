@@ -118,7 +118,7 @@ p.lead { font-size: 1.2rem; color: var(--grey); }
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 20px 0;
+  padding: 20px 28px;
 }
 .site-logo {
   font-family: var(--font-display);
@@ -585,3 +585,18 @@ p.lead { font-size: 1.2rem; color: var(--grey); }
   .guarantee { grid-template-columns: 1fr; }
   .plan__for { min-height: 0; }
 }
+
+/* Contact details block */
+.contact-details { margin-top: 36px; border-top: 1px solid var(--black-softer); }
+.contact-details__row {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--black-softer);
+  align-items: baseline;
+}
+.contact-details__row span { font-family: var(--font-display); font-size: 0.9rem; color: var(--grey); }
+.contact-details__row a, .contact-details__row div { color: var(--cream); word-break: break-word; }
+.contact-details__row a:hover { color: var(--red-bright); }
+@media (max-width: 480px) { .contact-details__row { grid-template-columns: 1fr; gap: 4px; } }
